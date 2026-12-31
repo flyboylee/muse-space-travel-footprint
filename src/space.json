@@ -1,0 +1,8 @@
+{
+  "description": "A travel footprint globe that lights up places the user has visited, starting with Chengdu 339 tower.",
+  "entry": "client/dist/index.html",
+  "name": "旅行足跡",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "lv-xing-zu-ji"
+}

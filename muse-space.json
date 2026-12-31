@@ -1,0 +1,11 @@
+{
+  "spec": "1",
+  "name": "旅行足跡",
+  "version": "1.0.0",
+  "category": "旅行",
+  "tags": ["旅行足跡", "地球", "地圖", "航線"],
+  "summary": "把去過的地方點亮在一顆會自轉的地球上",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "sources": []
+}
